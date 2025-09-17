@@ -121,15 +121,17 @@
             // DataGridViewHoaDonNhap
             // 
             DataGridViewHoaDonNhap.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DataGridViewHoaDonNhap.Location = new Point(70, 316);
+            DataGridViewHoaDonNhap.Location = new Point(274, 317);
             DataGridViewHoaDonNhap.Name = "DataGridViewHoaDonNhap";
-            DataGridViewHoaDonNhap.Size = new Size(1124, 206);
+            DataGridViewHoaDonNhap.Size = new Size(658, 206);
             DataGridViewHoaDonNhap.TabIndex = 8;
+            DataGridViewHoaDonNhap.CellClick += DataGridViewHoaDonNhap_CellClick;
             // 
             // txtMaHDN
             // 
             txtMaHDN.Location = new Point(297, 92);
             txtMaHDN.Name = "txtMaHDN";
+            txtMaHDN.ReadOnly = true;
             txtMaHDN.Size = new Size(219, 27);
             txtMaHDN.TabIndex = 9;
             // 
@@ -230,6 +232,7 @@
             Controls.Add(label1);
             Name = "FormHoaDonNhap";
             Text = "FormHoaDonNhap";
+            Load += FormHoaDonNhap_Load;
             ((System.ComponentModel.ISupportInitialize)DataGridViewHoaDonNhap).EndInit();
             ResumeLayout(false);
             PerformLayout();
